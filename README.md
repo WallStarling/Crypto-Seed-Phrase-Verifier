@@ -26,4 +26,4 @@ Built with security and privacy in mind, this application operates entirely offl
 ## Releases & Downloads
 
 To get the latest version of the application, please visit the [Releases](../../releases) page. Download the appropriate binary or package for your operating system and verify the checksums before running the software in an air-gapped environment.
-  
+   
